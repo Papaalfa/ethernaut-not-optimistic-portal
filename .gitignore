@@ -1,0 +1,18 @@
+# Compiler files
+cache/
+out/
+
+# Ignores development broadcast logs
+!/broadcast
+/broadcast/*/31337/
+/broadcast/**/dry-run/
+# transient forge broadcast artifacts (keep only run-latest.json)
+/broadcast/**/*.recovery.lock
+/broadcast/**/run-[0-9]*.json
+/broadcast/**/run-latest.*.json
+
+# Docs
+docs/
+
+# Dotenv file
+.env
